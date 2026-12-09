@@ -83,9 +83,7 @@ ARMES/
 │   └── robot sprites and interface resources
 │
 ├── saved_simulations/
-│   └── simulation save files
-│
-└── README.md
+  └── simulation save files
 ```
 
 *The structure may evolve as additional modules and features are introduced.*
